@@ -1,0 +1,16 @@
+round,skew_type,skew_param,norm_type,local_epochs,seed,train_loss,test_loss,test_acc,weight_divergence_l2,cosine_sim
+1,combined,alpha=0.3_angle=60.0_maj=0.8,none,1,42,0.80754,1.32261,0.6747,1.91035,0.29798
+2,combined,alpha=0.3_angle=60.0_maj=0.8,none,1,42,0.34013,0.61864,0.8135,1.26938,0.40511
+3,combined,alpha=0.3_angle=60.0_maj=0.8,none,1,42,0.20838,0.36733,0.8973,0.94066,0.30363
+4,combined,alpha=0.3_angle=60.0_maj=0.8,none,1,42,0.15476,0.29646,0.9114,0.788,0.21186
+5,combined,alpha=0.3_angle=60.0_maj=0.8,none,1,42,0.12829,0.24032,0.9247,0.73386,0.14387
+6,combined,alpha=0.3_angle=60.0_maj=0.8,none,1,42,0.1145,0.21557,0.9316,0.70106,0.10244
+7,combined,alpha=0.3_angle=60.0_maj=0.8,none,1,42,0.10366,0.19542,0.9379,0.67369,0.07865
+8,combined,alpha=0.3_angle=60.0_maj=0.8,none,1,42,0.09077,0.17904,0.9415,0.64241,0.04836
+9,combined,alpha=0.3_angle=60.0_maj=0.8,none,1,42,0.0859,0.15858,0.9482,0.63487,0.03544
+10,combined,alpha=0.3_angle=60.0_maj=0.8,none,1,42,0.08,0.14544,0.9541,0.62564,0.01942
+11,combined,alpha=0.3_angle=60.0_maj=0.8,none,1,42,0.073,0.13525,0.9574,0.60211,0.01268
+12,combined,alpha=0.3_angle=60.0_maj=0.8,none,1,42,0.07143,0.12892,0.9579,0.60801,0.0045
+13,combined,alpha=0.3_angle=60.0_maj=0.8,none,1,42,0.07179,0.12247,0.9602,0.61532,0.00151
+14,combined,alpha=0.3_angle=60.0_maj=0.8,none,1,42,0.06428,0.12153,0.9604,0.59099,-0.00288
+15,combined,alpha=0.3_angle=60.0_maj=0.8,none,1,42,0.05998,0.11233,0.9622,0.57829,-0.01027

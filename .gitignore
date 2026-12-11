@@ -1,0 +1,10 @@
+# Raw datasets & Python caches
+data_raw/
+__pycache__/
+*.py[cod]
+
+# Virtual environments & OS metadata
+.venv/
+venv/
+.DS_Store
+Thumbs.db
